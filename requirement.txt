@@ -1,0 +1,5 @@
+https://davidteather.github.io/TikTok-Api/#documentation
+installation of tiktokapi 
+plotly
+pandas
+streamlit
