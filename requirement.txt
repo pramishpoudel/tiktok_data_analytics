@@ -1,5 +1,7 @@
-streamlit
-pandas
-plotly
-TikTokApi
+streamlit==1.49.1
+pandas==2.3.2
+plotly==6.3.0
+TikTokApi==7.1.0
+Playwright== 1.55.0
+selenium==4.35.0
 
